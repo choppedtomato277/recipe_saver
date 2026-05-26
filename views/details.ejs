@@ -1,0 +1,33 @@
+<%- include('./partials/header.ejs') %>
+
+<div class="container mt-5">
+    <h1><%= recipe.name %></h1>
+    <hr>
+
+    <div class="mb-4">
+        <h3>Ingredients</h3>
+        <ul>
+            <% recipe.ingredients.split('\n').forEach(ingredient => { %>
+                <% if (ingredient.trim()) { %>
+                    <li><%= ingredient %></li>
+                <% } %>
+            <% }) %>
+        </ul>
+    </div>
+
+    <div class="mb-4">
+        <h3>Instructions</h3>
+        <ol>
+            <% recipe.instructions.split('\n').forEach(step => { %>
+                <% if (step.trim()) { %>
+                    <li><%= step %></li>
+                <% } %>
+            <% }) %>
+        </ol>
+    </div>
+
+    <div class="mt-5">
+        <a href="/recipes" class="btn btn-secondary">Back to All Recipes</a>
+        <a href="/recipes/delete/<%= id %>" class="btn btn-danger">Delete This Recipe</a>
+    </div>
+</div>

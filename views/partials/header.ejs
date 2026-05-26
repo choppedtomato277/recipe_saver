@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Saver App</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #5F8D6B; /* Sage Green */
+            --secondary-color: #A4BE7B; /* Olive Mist */
+            --accent-color: #D6A75B; /* Herb Gold */
+            --bg-color: #F7F4ED; /* Warm Linen */
+            --text-color: #243127; /* Deep Forest */
+        }
+        .navbar-custom {
+            background-color: var(--primary-color) !important;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .navbar-custom .navbar-brand, 
+        .navbar-custom .nav-link {
+            color: white !important;
+            font-weight: 600;
+        }
+        .navbar-custom .nav-link:hover {
+            color: var(--accent-color) !important;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+        .btn-primary {
+            background-color: var(--primary-color) !important;
+            border-color: var(--primary-color) !important;
+        }
+        .btn-primary:hover {
+            background-color: var(--secondary-color) !important;
+            border-color: var(--secondary-color) !important;
+        }
+        .btn-outline-success {
+            color: var(--primary-color) !important;
+            border-color: var(--primary-color) !important;
+        }
+        .btn-outline-success:hover {
+            background-color: var(--primary-color) !important;
+            color: white !important;
+        }
+        .card-header-custom {
+            background-color: var(--primary-color) !important;
+            color: var(--text-color) !important;
+        }
+        .card-header-custom th {
+            color: var(--text-color) !important;
+        }
+        .table-dark {
+            background-color: var(--text-color) !important;
+            color: var(--bg-color) !important;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">Recipe Saver App</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">All Recipes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/add">Add Recipe</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
